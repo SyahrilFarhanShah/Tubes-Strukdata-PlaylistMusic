@@ -18,24 +18,37 @@ public class Main {
     }
 
     static void menu() {
-        System.out.println("===== PLAYLIST STREAMING MUSIK =====");
-        System.out.println(" 1. Tambah pengguna");
-        System.out.println(" 2. Tambah lagu ke katalog");
-        System.out.println(" 3. Tampilkan semua pengguna");
-        System.out.println(" 4. Tampilkan semua lagu");
-        System.out.println(" 5. Tambah lagu ke playlist");
-        System.out.println(" 6. Hapus lagu dari playlist");
-        System.out.println(" 7. Tampilkan playlist pengguna");
-        System.out.println(" 8. Putar lagu");
-        System.out.println(" 9. Lagu paling banyak disimpan");
-        System.out.println("10. Rekomendasi lagu");
-        System.out.println("11. Total durasi playlist");
-        System.out.println("12. Putar playlist (shuffle)");
-        System.out.println("13. Top 5 trending");
-        System.out.println("14. Lagu yang sama-sama disimpan dua pengguna");
-        System.out.println("15. Tampilkan katalog BST (in-order)");
-        System.out.println("16. Info BST (tinggi, jumlah node, min, max)");
-        System.out.println(" 0. Keluar");
+        String[] barisMenu = {
+            "===== PLAYLIST STREAMING MUSIK =====",
+            " 1. Tambah pengguna",
+            " 2. Tambah lagu ke katalog",
+            " 3. Tampilkan semua pengguna",
+            " 4. Tampilkan semua lagu",
+            " 5. Tambah lagu ke playlist",
+            " 6. Hapus lagu dari playlist",
+            " 7. Tampilkan playlist pengguna",
+            " 8. Putar lagu",
+            " 9. Lagu paling banyak disimpan",
+            "10. Rekomendasi lagu",
+            "11. Total durasi playlist",
+            "12. Putar playlist (shuffle)",
+            "13. Top 5 trending",
+            "14. Lagu yang sama-sama disimpan dua pengguna",
+            "15. Tampilkan katalog BST (in-order)",
+            "16. Info BST (tinggi, jumlah node, min, max)",
+            " 0. Keluar"
+        };
+
+
+        for (String baris : barisMenu) {
+            System.out.println(baris);
+            try {
+                Thread.sleep(1000); 
+            } catch (InterruptedException exception) {
+                Thread.currentThread().interrupt();
+                return;
+            }
+        }
     }
 
     static void jalankan(int pilih) {
