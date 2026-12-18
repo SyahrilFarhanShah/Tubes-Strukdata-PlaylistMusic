@@ -1,0 +1,4 @@
+// supaya file compiler dari java ga ikut ke push ke git.
+// don't even complain to me. i tried to save all of us.
+
+*.class
